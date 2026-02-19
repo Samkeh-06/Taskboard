@@ -25,10 +25,10 @@ This README document the setup of the development environment(Git,Node.js) and v
 ## Evidence Screenshots
 
 ### Node.js & npm Verification
-![Node Version](screenshots/node-version.png)
+![Node Version](screenshots/node&npm.png)
 
 ### hello-node.js Output
-![Hello Node Output](screenshots/hello-node.png)
+![Hello Node Output](screenshots/node.js.png)
 
 ### Chrome Network Panel
 ![Network Panel](screenshots/network-panel.png)
