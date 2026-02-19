@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task</title>
+</head>
+<body>
+    <a href="#">Skip to content</a>
+
+    <header>
+        <h1>Task Manager</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="add-task.html">Add Task</a></li>
+                <li><a href="about.html">About</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section>
+            <h2> Add A New Task</h2>
+            <form action="" method="post">
+                <div>
+                <label for="task-title">Task Title</label>
+                <input type="text" class="task-title" name="task-title" required>
+                </div>
+
+                <div>
+                    <label for="task-description">Task Description</label>
+                    <textarea class="task-description" name="task-description"></textarea>
+                </div>
+
+                <div>
+                    <label for="due-date" >Due Date</label>
+                    <input type="date" name="due-date" class="due-date" required>
+                </div>
+
+                <div>
+                    <label for="task-status">Status</label>
+                    <select class="task-status" name="task-status" required>
+                        <option value="">Select Status</option>
+                        <option value="not-started">Not Started</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+                <button type="Submit">Add Task</button>
+            </form>
+        </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Task Manager Prototype </p>
+</footer>
+</body>
+</html>
